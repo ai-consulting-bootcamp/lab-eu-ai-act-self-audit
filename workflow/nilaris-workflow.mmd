@@ -1,0 +1,9 @@
+flowchart TD
+    A["Google Drive historical pump PDF"] --> B["Read-only capture of a fixed revision"]
+    B --> C["Extract readable text"]
+    C --> D["Propose fields and attach source evidence"]
+    D --> E["Engineer checks, edits and saves the draft"]
+    E --> F{"Engineer approves the saved revision"}
+    F -->|"Needs changes"| E
+    F -->|"Approves"| G["PostgreSQL stores the approved version"]
+    G -.-> H["Proposed Excel handoff from approved version"]

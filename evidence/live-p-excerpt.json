@@ -1,0 +1,22 @@
+{
+  "provenance": "Transcribed excerpt from Plan163, Plan164 and Recovery169 project reports, 15 November 2026. The full PDF and original execution logs are absent from this package.",
+  "source": {
+    "name": "P.pdf",
+    "synthetic": true,
+    "bytes": 1505,
+    "checksum_excerpt": "4fb883…336c34"
+  },
+  "observations": [
+    {"source_text": "Flow rate: 12 m3/h", "kind": "technical"},
+    {"source_text": "Pressure: 6 bar", "kind": "technical"},
+    {"source_text": "Material: Cast iron", "kind": "technical"},
+    {"source_text": "Delivery: Six weeks", "kind": "logistics"}
+  ],
+  "approval_excerpt": {
+    "saved_revision": 1,
+    "approved_version": 1,
+    "fields": [
+      {"name": "Volumetric flow rate", "evidence_index": 0}
+    ]
+  }
+}
