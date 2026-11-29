@@ -1,0 +1,16 @@
+{
+  "scope": "Local replay using a recorded excerpt",
+  "database": "SQLite in memory",
+  "rows": [
+    {
+      "Approved version": 1,
+      "Saved revision": 1,
+      "Source": "P.pdf",
+      "Approved field": "Volumetric flow rate",
+      "Source evidence excerpt": "Flow rate: 12 m3/h"
+    }
+  ],
+  "workbook": "approved-schema-excerpt.xlsx",
+  "workbook_rows_match_database_query": true,
+  "next_version_absent": true
+}
