@@ -1,7 +1,5 @@
 # Audit your own project
 
-**Track:** Module 7 — EU AI Act · **When:** Week 7, Day 2 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files

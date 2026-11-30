@@ -6,9 +6,22 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
-In this lab, you apply EU AI Act compliance thinking to work you actually built. Instead of a hypothetical scenario, the subject is your own Week 5 Project project — the AI system you designed and built earlier in the course.
+In this lab, you apply EU AI Act compliance thinking to work you actually built. Instead of a hypothetical scenario, the subject is your own Project 3 — the AI system you designed and built earlier in the course.
 
 This is harder than auditing a fictional case. You know the system well, which means you have blind spots. You made design choices that felt reasonable at the time, and now you have to hold them up to a regulatory lens.
+
+## Core path
+
+1. Complete **CFU checkpoints**.
+2. Complete **1. Recognize**.
+3. Complete **2. Map roles**.
+4. Complete **3. Identify obligations**.
+5. Complete **4. Gap analysis**.
+6. Complete **5. Remediation**.
+7. Complete **Core**.
+8. Complete **Phase 1: Write the system brief**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
 
 ## Lesson alignment
 
@@ -31,7 +44,7 @@ This is harder than auditing a fictional case. You know the system well, which m
 
 Before you can audit a system, you need to describe it precisely. Vague descriptions produce vague audits.
 
-Pull up your Week 5 Project project. Your first task is to write a **system brief** — a one-page description of what you actually built, written as if you were handing it to an external reviewer who has never seen it before.
+Pull up your Project 3. Your first task is to write a **system brief** — a one-page description of what you actually built, written as if you were handing it to an external reviewer who has never seen it before.
 
 Your system brief must answer:
 
@@ -157,7 +170,7 @@ For each Gap or Partial in your checklist (or, for non-high-risk systems, any tr
 
 ### Phase 6: Compliance memo
 
-Write a one-page compliance memo addressed to a fictional "Head of Product" at your Week 5 Project client. It should cover:
+Write a one-page compliance memo addressed to a fictional "Head of Product" at your Project 3 client. It should cover:
 
 1. **System classification** — one sentence stating the tier and the basis
 2. **Role map** — who is provider, who is deployer
@@ -186,3 +199,50 @@ Pick the single most significant gap you identified and draft the artifact neede
 - A draft FRIA scope (who is affected, what rights are at risk, what mitigation is proposed)
 
 Keep it to half a page. The goal is to experience what remediation actually looks like, not to produce a final legal document.
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
